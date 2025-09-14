@@ -1,0 +1,190 @@
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8e3200; /* Deep warm brown */
+  padding: 12px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left (Logo/Title) */
+.navbar-left h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #f3e5ab; /* Golden */
+}
+
+/* Center (Menu) */
+.navbar-center ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-center ul li {
+  position: relative;
+  margin: 0 15px;
+}
+
+.navbar-center ul li a {
+  text-decoration: none;
+  color: #fff; /* White text */
+  font-weight: 500;
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+
+.navbar-center ul li a:hover,
+.navbar-center ul li.active > a {
+  background: #f3e5ab; 
+  color: #e83e06; 
+  border-radius: 6px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-right input {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.navbar-right select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+}
+
+/* ========== MAIN IMAGE ========== */
+#image {
+  width: 100%;
+  height: 100vh; /* full screen */
+  overflow: hidden;
+}
+
+#image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  /* background-image: url('assets/geeta.webp'); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(195, 119, 119);
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.hero-text h1,
+.hero-text h2 {
+  color: #beaaaa; /* dark color */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* optional: makes text stand out on image */
+}
+
+.highlight {
+  color: #fcd34d; /* Light yellow */
+}
+
+.read-button {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.read-button:hover {
+  background-color: #f0f0f0;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .read-button {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Parent item should be relatively positioned */
+.dropdown {
+  position: relative;
+}
+
+/* Hide submenu by default */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+  min-width: 160px;
+  padding: 10px 0;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Styling for dropdown links */
+.dropdown-menu li {
+  list-style: none;
+  padding: 10px 20px;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f3f3f3;
+}
+
+main {
+  background-image: url('https://wallpapercave.com/wp/wp2768264.jpg'); 
+  background-size: cover;        
+  background-position: center;  
+  background-repeat: no-repeat; 
+  height: 100vh;               
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;                  
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+}
+
